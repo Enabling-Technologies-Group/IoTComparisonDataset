@@ -1,0 +1,5 @@
+Name,Layer,Protocol,Format,OverheadOfLayer,LayerOverhead,OverheadRatio,OverheadNonData
+MQTTProtobuf,Ethernet,MQTT0,Protobuf,77.65,77.65,87.53,44.19
+MQTTProtobuf,IP,MQTT0,Protobuf,72.6,59.22,87.53,44.19
+MQTTProtobuf,TCP,MQTT0,Protobuf,59.54,32.9,87.53,44.19
+MQTTProtobuf,MQTT0,MQTT0,Protobuf,22.74,6.58,87.53,44.19

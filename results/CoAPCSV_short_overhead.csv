@@ -1,0 +1,5 @@
+Name,Layer,Protocol,Format,OverheadOfLayer,LayerOverhead,OverheadRatio,OverheadNonData
+CoAPCSV,Ethernet,COAP,CSV,70.87,70.87,82.83,41.07
+CoAPCSV,IP,COAP,CSV,65.21,54.6,82.83,41.07
+CoAPCSV,UDP,COAP,CSV,51.85,31.37,82.83,41.07
+CoAPCSV,COAP,COAP,CSV,43.11,22.07,82.83,41.07

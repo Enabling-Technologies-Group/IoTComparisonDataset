@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+import "google/protobuf/timestamp.proto";
+import "google/protobuf/wrappers.proto";
+
+message WeatherRecord1 {
+  google.protobuf.Timestamp time = 1;
+  google.protobuf.DoubleValue t_air = 2;
+}
+
+message WeatherDataset1 {
+  repeated WeatherRecord1 records = 1;
+}

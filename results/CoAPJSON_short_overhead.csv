@@ -1,0 +1,5 @@
+Name,Layer,Protocol,Format,OverheadOfLayer,LayerOverhead,OverheadRatio,OverheadNonData
+CoAPJSON,Ethernet,COAP,JSON,58.05,58.05,73.3,36.35
+CoAPJSON,IP,COAP,JSON,51.6,44.73,73.3,36.35
+CoAPJSON,UDP,COAP,JSON,37.99,25.7,73.3,36.35
+CoAPJSON,COAP,COAP,JSON,30.12,18.08,73.3,36.35

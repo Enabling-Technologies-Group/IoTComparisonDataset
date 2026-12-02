@@ -1,0 +1,5 @@
+Name,Layer,Protocol,Format,OverheadOfLayer,LayerOverhead,OverheadRatio,OverheadNonData
+HTTPAvro,Ethernet,HTTP1,Avro,40.11,40.11,53.41,22.21
+HTTPAvro,IP,HTTP1,Avro,38.51,37.5,53.41,22.21
+HTTPAvro,TCP,HTTP1,Avro,36.06,33.77,53.41,22.21
+HTTPAvro,HTTP1,HTTP1,Avro,33.4,30.04,53.41,22.21

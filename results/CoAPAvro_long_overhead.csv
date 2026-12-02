@@ -1,0 +1,5 @@
+Name,Layer,Protocol,Format,OverheadOfLayer,LayerOverhead,OverheadRatio,OverheadNonData
+CoAPAvro,Ethernet,COAP,Avro,15.97,15.97,27.38,13.57
+CoAPAvro,IP,COAP,Avro,12.77,12.3,27.38,13.57
+CoAPAvro,UDP,COAP,Avro,7.76,7.07,27.38,13.57
+CoAPAvro,COAP,COAP,Avro,5.59,4.97,27.38,13.57

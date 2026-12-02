@@ -1,0 +1,5 @@
+Name,Layer,Protocol,Format,OverheadOfLayer,LayerOverhead,OverheadRatio,OverheadNonData
+HTTPProtobuf,Ethernet,HTTP1,Protobuf,92.65,92.65,95.58,39.85
+HTTPProtobuf,IP,HTTP1,Protobuf,92.17,86.59,95.58,39.85
+HTTPProtobuf,TCP,HTTP1,Protobuf,91.38,77.93,95.58,39.85
+HTTPProtobuf,HTTP1,HTTP1,Protobuf,90.4,69.27,95.58,39.85

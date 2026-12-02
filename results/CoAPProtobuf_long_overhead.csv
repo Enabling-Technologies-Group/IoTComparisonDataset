@@ -1,0 +1,5 @@
+Name,Layer,Protocol,Format,OverheadOfLayer,LayerOverhead,OverheadRatio,OverheadNonData
+CoAPProtobuf,Ethernet,COAP,Protobuf,18.99,18.99,31.74,15.74
+CoAPProtobuf,IP,COAP,Protobuf,15.3,14.63,31.74,15.74
+CoAPProtobuf,UDP,COAP,Protobuf,9.4,8.41,31.74,15.74
+CoAPProtobuf,COAP,COAP,Protobuf,6.8,5.92,31.74,15.74

@@ -1,0 +1,5 @@
+Name,Layer,Protocol,Format,OverheadOfLayer,LayerOverhead,OverheadRatio,OverheadNonData
+MQTTAvro,Ethernet,MQTT0,Avro,53.64,53.64,70.03,35.35
+MQTTAvro,IP,MQTT0,Avro,46.88,40.91,70.03,35.35
+MQTTAvro,TCP,MQTT0,Avro,32.89,22.73,70.03,35.35
+MQTTAvro,MQTT0,MQTT0,Avro,8.93,4.55,70.03,35.35

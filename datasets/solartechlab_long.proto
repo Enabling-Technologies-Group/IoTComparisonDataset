@@ -1,0 +1,84 @@
+syntax = "proto3";
+
+import "google/protobuf/timestamp.proto";
+import "google/protobuf/wrappers.proto";
+
+message WeatherRecord2 {
+  google.protobuf.Timestamp time = 1;
+
+  // PV Power
+  google.protobuf.DoubleValue pv_power_1 = 2;
+  google.protobuf.DoubleValue pv_power_2 = 3;
+  google.protobuf.DoubleValue pv_power_3 = 4;
+  google.protobuf.DoubleValue pv_power_4 = 5;
+  google.protobuf.DoubleValue pv_power_5 = 6;
+  google.protobuf.DoubleValue pv_power_6 = 7;
+  google.protobuf.DoubleValue pv_power_7 = 8;
+  google.protobuf.DoubleValue pv_power_8 = 9;
+  google.protobuf.DoubleValue pv_power_9 = 10;
+  google.protobuf.DoubleValue pv_power_10 = 11;
+
+  // T_air
+  google.protobuf.DoubleValue t_air_1 = 12;
+  google.protobuf.DoubleValue t_air_2 = 13;
+  google.protobuf.DoubleValue t_air_3 = 14;
+  google.protobuf.DoubleValue t_air_4 = 15;
+  google.protobuf.DoubleValue t_air_5 = 16;
+  google.protobuf.DoubleValue t_air_6 = 17;
+  google.protobuf.DoubleValue t_air_7 = 18;
+  google.protobuf.DoubleValue t_air_8 = 19;
+  google.protobuf.DoubleValue t_air_9 = 20;
+  google.protobuf.DoubleValue t_air_10 = 21;
+
+  // G_h
+  google.protobuf.DoubleValue g_h_1 = 22;
+  google.protobuf.DoubleValue g_h_2 = 23;
+  google.protobuf.DoubleValue g_h_3 = 24;
+  google.protobuf.DoubleValue g_h_4 = 25;
+  google.protobuf.DoubleValue g_h_5 = 26;
+  google.protobuf.DoubleValue g_h_6 = 27;
+  google.protobuf.DoubleValue g_h_7 = 28;
+  google.protobuf.DoubleValue g_h_8 = 29;
+  google.protobuf.DoubleValue g_h_9 = 30;
+  google.protobuf.DoubleValue g_h_10 = 31;
+
+  // G_tilt
+  google.protobuf.DoubleValue g_tilt_1 = 32;
+  google.protobuf.DoubleValue g_tilt_2 = 33;
+  google.protobuf.DoubleValue g_tilt_3 = 34;
+  google.protobuf.DoubleValue g_tilt_4 = 35;
+  google.protobuf.DoubleValue g_tilt_5 = 36;
+  google.protobuf.DoubleValue g_tilt_6 = 37;
+  google.protobuf.DoubleValue g_tilt_7 = 38;
+  google.protobuf.DoubleValue g_tilt_8 = 39;
+  google.protobuf.DoubleValue g_tilt_9 = 40;
+  google.protobuf.DoubleValue g_tilt_10 = 41;
+
+  // W_s
+  google.protobuf.DoubleValue w_s_1 = 42;
+  google.protobuf.DoubleValue w_s_2 = 43;
+  google.protobuf.DoubleValue w_s_3 = 44;
+  google.protobuf.DoubleValue w_s_4 = 45;
+  google.protobuf.DoubleValue w_s_5 = 46;
+  google.protobuf.DoubleValue w_s_6 = 47;
+  google.protobuf.DoubleValue w_s_7 = 48;
+  google.protobuf.DoubleValue w_s_8 = 49;
+  google.protobuf.DoubleValue w_s_9 = 50;
+  google.protobuf.DoubleValue w_s_10 = 51;
+
+  // W_d
+  google.protobuf.DoubleValue w_d_1 = 52;
+  google.protobuf.DoubleValue w_d_2 = 53;
+  google.protobuf.DoubleValue w_d_3 = 54;
+  google.protobuf.DoubleValue w_d_4 = 55;
+  google.protobuf.DoubleValue w_d_5 = 56;
+  google.protobuf.DoubleValue w_d_6 = 57;
+  google.protobuf.DoubleValue w_d_7 = 58;
+  google.protobuf.DoubleValue w_d_8 = 59;
+  google.protobuf.DoubleValue w_d_9 = 60;
+  google.protobuf.DoubleValue w_d_10 = 61;
+}
+
+message WeatherDataset2 {
+  repeated WeatherRecord2 records = 1;
+}
